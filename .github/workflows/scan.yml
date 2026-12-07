@@ -2,7 +2,7 @@ name: geo-scan
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 */8 * * *"
+    - cron: "17 */2 * * *"
 jobs:
   scan:
     runs-on: ubuntu-latest
